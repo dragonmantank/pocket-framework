@@ -1,6 +1,8 @@
 # Pocket Framework
 #### A small PHP framework that tries to get out of the way
 
+![Tests](https://github.com/dragonmantank/pocket-framework/actions/workflows/tests.yml/badge.svg)
+
 Pocket Framework is a small PHP framework that is designed to get out of the way. Write your code using plain PHP Objects for almost anything, sprinkle in a few attributes, and you are all set!
 
 ## Installation
@@ -12,7 +14,7 @@ composer require pocket-framework/framework
 ```
 
 ### Requirements
-- PHP 8.1 or higher
+- PHP 8.2 or higher
 
 ## Usage
 

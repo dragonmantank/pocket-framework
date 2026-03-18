@@ -5,3 +5,5 @@ phinx.php
 .vscode
 node_modules/
 data/uploads/
+composer.lock
+.phpunit.cache
