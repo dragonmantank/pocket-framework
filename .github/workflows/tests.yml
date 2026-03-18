@@ -4,7 +4,9 @@ on:
   push:
     branches: [ main, develop ]
   pull_request:
-    branches: [ main, develop ]
+    # Trigger on all pull requests (remove branch restriction for PR testing)
+    branches: [ '*' ]
+  workflow_dispatch:  # Allows manual triggering from GitHub UI
 
 jobs:
   test:
